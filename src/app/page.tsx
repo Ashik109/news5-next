@@ -556,7 +556,7 @@ export default function Page() {
           <p className="fs-6 md:fs-5 lg:fs-3 -ls-xs fw-medium text-gray-500 dark:text-gray-300">
             {"Full-featured, professional-looking news, editorial and magazine design that concentrates all the attention on the content you share, highlighting your expertise in the media field."}
           </p>
-          <a href="#" className="animate-btn btn btn-md lg:btn-lg btn-primary dark:bg-lime dark:text-black dark:border-lime text-none gap-0 rounded-pill mt-4">
+          <a href="https://1.envato.market/DWPJv5" target="_blank" className="animate-btn btn btn-md lg:btn-lg btn-primary dark:bg-lime dark:text-black dark:border-lime text-none gap-0 rounded-pill mt-4">
             <span>
               {"Buy News 5"}
             </span>
