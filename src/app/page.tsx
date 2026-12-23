@@ -533,7 +533,7 @@ export default function Page() {
               </ul>
             </div>
             <div className="uc-navbar-right">
-              <a href="#" className="animate-btn btn btn-sm lg:btn-md btn-dark dark:bg-white dark:border-white dark:text-dark text-none gap-0 rounded-pill">
+              <a href="https://1.envato.market/DWPJv5" target="_blank" className="animate-btn btn btn-sm lg:btn-md btn-dark dark:bg-white dark:border-white dark:text-dark text-none gap-0 rounded-pill">
                 <span>
                   {"Try it now"}
                 </span>
@@ -1342,7 +1342,7 @@ export default function Page() {
             <p className="fs-6 md:fs-5 lg:fs-4 -ls-xs fw-medium text-gray-500 dark:text-gray-300">
               {"The premium news site template you've been looking for."}
             </p>
-            <a href="#" className="btn btn-md xl:btn-lg btn-primary dark:bg-lime dark:border-lime dark:text-dark rounded-pill gap-2 mt-4 xl:mt-6">
+            <a href="https://1.envato.market/DWPJv5" target="_blank" className="btn btn-md xl:btn-lg btn-primary dark:bg-lime dark:border-lime dark:text-dark rounded-pill gap-2 mt-4 xl:mt-6">
               <span>
                 {"Try it Now"}
               </span>
